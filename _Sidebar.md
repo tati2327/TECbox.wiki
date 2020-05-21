@@ -1,7 +1,7 @@
 **Documentación Técnica**
 
 * [Métodos Implementados](https://github.com/tati2327/TECbox/wiki/M%C3%A9todos-Implementados)
-* [Estructuras y Entidades desarrolladas](https://github.com/tati2327/TECbox/wiki/Estructuras-y-Entidades-Desarrolladas.)
+* [Estructuras y Entidades desarrolladas](https://github.com/tati2327/TECbox/wiki/Estructuras-y-Entidades-Desarrolladas)
 * [Arquitectura desarrollada](https://github.com/tati2327/TECbox/wiki/Arquitectura-desarrollada)
 * [Diagrama de clases](https://github.com/tati2327/TECbox/wiki/Diagrama-de-clases)
 * [Diagrama conceptual](https://github.com/tati2327/TECbox/wiki/Diagrama-conceptual)
