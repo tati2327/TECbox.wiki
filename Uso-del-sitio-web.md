@@ -1,5 +1,25 @@
-## Client View
-   Para l
+## Vista web del cliente
+La página inicial de TECBox lo llevará a la tienda principal donde podrá encontrar artículos varios, un filtro, y su carrito de compras.
+![image](https://user-images.githubusercontent.com/43054464/82629300-79e5b980-9bac-11ea-8af2-24f6937ed9e7.png)
+Cada tarjeta le mostrará un artículo con su respectivo precio, descripción e imagen. Al presionar "add to cart" la aplicación añadirá el articulo a su carrito de compras donde verá una lista con el actual estado.
+
+Al lado izquierdo de la pantalla se encuentra la opción de filtro por precio, el cual le permitirá manejar que artículos aparecerán en su pantalla de Shop.
+
+En la parte superior derecha de la pantalla encontrará la barra de navegación
+4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
+ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
+número de cédula (Física o Jurídica), correo electrónico, casillero, Teléfono
+celular y de la casa, dirección de entrega (Provincia, cantón, distrito y otras
+señas), usuario y password.
+4.1.1.4.3. Rastreo de paquete: El sistema debe proveer una consulta donde se
+ingresa el número de traqueo del paquete y le mostrara en pantalla el detalle
+del rastreo del paquete.
+4.1.1.4.4. Compra de productos: por cada compra se almacenará entre otros datos:
+producto(s) que se vende(n), cantidad, precio unitario por producto y precio
+total, finalmente se podrá ver el precio de la venta total, descuento e impuesto.
+Una vez finalizada la venta existirá un proceso automático de creación de
+paquete y asignación del paquete al cliente.
+   
 ## Admin View
 
 ## Bodega View
