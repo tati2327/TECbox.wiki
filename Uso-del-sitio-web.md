@@ -61,8 +61,69 @@ Lo regresara a la tienda principal donde puede continuar comprando.
 
 
 ## Admin View
+La administración posee 6 gestiones diferentes, se puede ingresar a cada una de ellas desde el menu desplegable en la esquina superior derecha de la página, como se muestra en la imagen:
+
+
+![admin](https://github.com/tati2327/TECbox/blob/master/adminview.png)
+
+
+### Gestión de Roles
+En la vista de la gestión de roles, se gestiona los roles de trabajo de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida, el nombre del rol y la descripción. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+![roles](https://github.com/tati2327/TECbox/blob/master/roles.png)
+
+
+### Gestión de Sucursales
+En la vista de la gestión de sucursales, se gestiona las sucursales de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida, nombre de la sucursal, la dirección, teléfono y encargado. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/sucursales.png)
+
+
+### Gestión de Trabajadores
+En la vista de la gestión de trabajadores, se gestiona los trabajadores de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida sobre cada trabajador, nombre completo, cédula, fecha de ingreso, fecha de nacimiento, sucursal donde labora y los salarios por mes y hora. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/trabajadores.png)
+
+
+### Gestión de Vendedores
+En la vista de la gestión de vendedores, se gestiona los vendedores de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida acerca del vendedor, el nombre y número de cédula. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/vendedores.png)
+
+
+### Gestión de Productos
+En la vista de la gestión de productos, se gestiona los productos de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida del producto. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/productos.png)
+
+
+### Gestión de Rutas
+En la vista de la gestión de rutas, se gestiona las rutas de entrega de los productos, aquí hay un formulario el cual se rellena colocando la información requerida de la ruta. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/rutas.png)
+
 
 ## Bodega View
+
+
+### Gestión de Paquetes
+En la vista de la gestión de paquetes, se gestiona los paquetes de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida del producto. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/paquetes.png)
+
+
+### Gestión de Rastreo de Paquetes
+En la vista de la gestión de rastreo de paquetes, se gestiona el rastreo de los paquetes de la empresa, aquí hay un formulario el cual se rellena colocando la información requerida del producto. Esta información se puede ingresar, modificar o eliminar en la base de datos.
+
+
+![roles](https://github.com/tati2327/TECbox/blob/master/rastreo.png)
+
 
 ## Reports View
 En esta sección existe la posibilidad de acceder a 3 vistas, las cuales son sales, tracking y shipped Products.
