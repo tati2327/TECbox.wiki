@@ -77,7 +77,9 @@ A partir de este punto ya podemos acceder a cualquiera de las 3 vistas, las cual
 ### Sales
 
 En esta vista podremos encontrar una tabla que presenta los productos más vendidos por Tecbox.
-https://github.com/tati2327/TECbox/blob/master/SalesView.jpeg
+
+![](https://github.com/tati2327/TECbox/blob/master/SalesView.jpeg)
+
 Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre los campos de texto sobre la parte superior izquierda de la tabla. El campo de texto de la izquierda representa la fecha inicial y el de la derecha la fecha final con las cuales vamos a filtrar la información. Cada cuadro de texto al presionarlo nos mostrará un calendario en el cual debemos elegir una fecha en cada uno, esto se logra con solo dar click sobre alguno de los días que muestra. Tal como se observa en la siguiente imagen.
 
 ![](https://github.com/tati2327/TECbox/blob/master/Calendar.jpeg)
