@@ -31,3 +31,6 @@ Requerimientos para instalar json server:
 | ------------- | ------------- |
 | NodeJS |  Es necesario contar con este entorno ya instalado en tu equipo, si aún no lo instalas, visita su página web y sigue los pasos |
 | Cliente REST  | Este en realidad no es un requerimiento, pero es aconsejable para poder probar la API con distintos parámetros y escenarios antes de escribir una línea de código. Yo uso POSTMAN, pero cualquiera puede servir.|
+
+La forma de instalación es corriendo el comando en la terminar (WINDOWS + R):
+> `npm install -g json-server`
