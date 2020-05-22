@@ -1,4 +1,4 @@
-## Requerimientos de software necesarios para el funcionamiento.
+## Requerimientos necesarios para el buen funcionamiento.
 
    Windows 8+
 
