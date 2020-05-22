@@ -8,3 +8,5 @@
 
 
 * Bootstrap. (s.f.). Obtenido de _https://getbootstrap.com/docs/4.5/getting-started/introduction/_
+
+* Dunn, C. (29 de 04 de 2018). Stackoverflow. Obtenido de _https://stackoverflow.com/questions/50083169/how-to-save-text-from-input-to-variable-in-angular_
