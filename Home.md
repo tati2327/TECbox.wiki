@@ -1,4 +1,4 @@
-#TECbox
+# TECbox
 ***
 **Ingeniería en Computadores <br>**
 **CE 3101 | Bases de Datos | Tarea Corta 1 <br>**
