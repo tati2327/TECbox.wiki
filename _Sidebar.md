@@ -21,5 +21,6 @@
 * [Preguntas Frecuentes](https://github.com/tati2327/TECbox/wiki/Preguntas-Frecuentes)
 
 **Documento de Instalación**
-* [Requerimientos del Sistema](https://github.com/tati2327/TECbox/wiki/Requerimientos-del-Sistema)
+* [Introducción](https://github.com/tati2327/TECbox/wiki/Introducci%C3%B3n)
+* [Recursos hardware](https://github.com/tati2327/TECbox/wiki/Recursos-hardware)
 
