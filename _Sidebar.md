@@ -23,4 +23,6 @@
 **Documento de Instalación**
 * [Introducción](https://github.com/tati2327/TECbox/wiki/Introducci%C3%B3n)
 * [Recursos hardware](https://github.com/tati2327/TECbox/wiki/Recursos-hardware)
+* [Recursos software](https://github.com/tati2327/TECbox/wiki/Recursos-software)
+
 
