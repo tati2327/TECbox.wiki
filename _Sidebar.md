@@ -16,7 +16,6 @@
 * [Uso de un manejador de código](https://github.com/tati2327/TECbox)
 
 **Manual de Usuario**
-* [Acerca del sitio web](https://github.com/tati2327/TECbox/wiki/Acerca-del-sitio-web)
 * [Acceso al sitio web](https://github.com/tati2327/TECbox/wiki/Acceso-al-sitio-web)
 * [Uso del sitio web](https://github.com/tati2327/TECbox/wiki/Uso-del-sitio-web)
 
