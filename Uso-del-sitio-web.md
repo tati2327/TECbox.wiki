@@ -1,11 +1,28 @@
 ## Vista web del cliente
 La página inicial de TECBox lo llevará a la tienda principal donde podrá encontrar artículos varios, un filtro, y su carrito de compras.
+
 ![image](https://user-images.githubusercontent.com/43054464/82629300-79e5b980-9bac-11ea-8af2-24f6937ed9e7.png)
 Cada tarjeta le mostrará un artículo con su respectivo precio, descripción e imagen. Al presionar "add to cart" la aplicación añadirá el articulo a su carrito de compras donde verá una lista con el actual estado.
 
 Al lado izquierdo de la pantalla se encuentra la opción de filtro por precio, el cual le permitirá manejar que artículos aparecerán en su pantalla de Shop.
 
 En la parte superior derecha de la pantalla encontrará la barra de navegación donde podrá moverse entre las diferentes vistas. La vista cliente le ofrecerá las siguientes sub páginas.
+
+![image](https://user-images.githubusercontent.com/43054464/82630223-57a16b00-9baf-11ea-9fda-87b61536dfeb.png)
+
+  1. Management
+
+Esta vista le permitirá manejar todo lo referente a su cuenta cliente en TECBox. Al clickear en Management verá un menú con las siguientes opciones.
+
+![image](https://user-images.githubusercontent.com/43054464/82630378-b961d500-9baf-11ea-9e81-1a66ef1d2c56.png)
+
+      a. Sign Up para crear una cuenta.
+      b. Modify si desea realizar algún cambio a una cuenta ya creada.
+      c. Delete si desea eliminar su cuenta de TECBox
+
+   **Sign Up**
+![image](https://user-images.githubusercontent.com/43054464/82630552-4016b200-9bb0-11ea-930e-079fa9c65a3f.png)
+
 
 4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
 ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
