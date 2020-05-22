@@ -1,7 +1,10 @@
-Steven B. (2010). Get selected value in dropdown list using JavaScript. Mayo 17, 2020, de StackOverflow Sitio web: https://stackoverflow.com/questions/1085801/get-selected-value-in-dropdown-list-using-javascript
 
-Anvesh. (2018). HTML | DOM Storage setItem() Method. Mayo 20, 2020, de GeeksForGeeks Sitio web: https://www.geeksforgeeks.org/html-dom-storage-setitem-method/
+***
 
-Sunil Bhuvanapalli. (2016). NgIf by passing multiple conditions in angular. Mayo 14, 2020, de Hashnode Sitio web: https://hashnode.com/post/ngif-by-passing-multiple-conditions-in-angular2-ciww3dzz2001l1n53izrgfg14
+* Carrero, H. (s.f.). Programacion.net. Obtenido de _https://programacion.net/articulo/bootstrap_datetimepicker-_o_como_anadir_un_calendario_a_un_campo_input_1796_
 
-Angular dev. (2020). Documentation. Mayo, de Angular Sitio web: https://angular.io/docs
+
+* Angular. (s.f.). Obtenido de _https://angular.io/docs_
+
+
+* Bootstrap. (s.f.). Obtenido de _https://getbootstrap.com/docs/4.5/getting-started/introduction/_
