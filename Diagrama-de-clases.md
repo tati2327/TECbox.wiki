@@ -1,1 +1,1 @@
-y un documento que explique el porqué del diseño.
+![](https://github.com/tati2327/TECbox/blob/master/Untitled%20Diagram%20(2).png)
