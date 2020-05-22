@@ -23,6 +23,12 @@
 
 ![image](https://user-images.githubusercontent.com/43054464/82627166-fb3a4d80-9ba6-11ea-93c7-994363c72f62.png)
 
+    5. Una vez el server este funcionando, digite el siguiente comando en la carpeta de su proyecto.
+
+![image](https://user-images.githubusercontent.com/43054464/82627349-77349580-9ba7-11ea-8103-702a1c12648a.png)
+
+    6. La aplicación móvil se abrirá en la dirección http://localhost:4200/
+
 
 
 
