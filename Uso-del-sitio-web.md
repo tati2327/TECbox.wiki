@@ -1,4 +1,12 @@
 ## Vista web del cliente
+Para iniciar sesión favor dirigirse a la esquina superior derecha, donde verá este botón
+![image](https://user-images.githubusercontent.com/43054464/82631734-743fa200-9bb3-11ea-855a-80bee6ecf5af.png)
+
+Al presionarlo este lo redirigirá a la siguiente vista
+![image](https://user-images.githubusercontent.com/43054464/82631619-2dea4300-9bb3-11ea-996a-a36b6b9b9848.png)
+
+Debe ingresar su nombre de usuario y contraseña, tenga presente que debajo de esta hay un botón que puede llevarlo a registrarse en caso de que no lo este.
+
 La página inicial de TECBox lo llevará a la tienda principal donde podrá encontrar artículos varios, un filtro, y su carrito de compras.
 
 ![image](https://user-images.githubusercontent.com/43054464/82629300-79e5b980-9bac-11ea-8af2-24f6937ed9e7.png)
@@ -37,6 +45,16 @@ Para realizar algún cambio sobre su cuenta debe dirigirse a "Modify" donde se l
 
 Borrar la cuenta de TECBox. Eliminará su información de la aplicación.
 
+
+   2. Find My Package!
+
+![image](https://user-images.githubusercontent.com/43054464/82631510-d51aaa80-9bb2-11ea-95f6-2eb99ca8b435.png)
+
+Esta ventana le permitirá visualizar toda actualización sobre el estado de su paquete, puntos de referencia y fechas estimadas para cada ubicación por donde el paquete a hecho check-in y check-out.
+
+   3. Shop
+
+Lo regresara a la tienda principal donde puede continuar comprando.
 4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
 ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
 número de cédula (Física o Jurídica), correo electrónico, casillero, Teléfono
