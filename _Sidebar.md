@@ -18,6 +18,7 @@
 **Manual de Usuario**
 * [Acceso al sitio web](https://github.com/tati2327/TECbox/wiki/Acceso-al-sitio-web)
 * [Uso del sitio web](https://github.com/tati2327/TECbox/wiki/Uso-del-sitio-web)
+* [Preguntas Frecuentes](https://github.com/tati2327/TECbox/wiki/Preguntas-Frecuentes)
 
 **Documento de Instalación**
 * [Servidor Web](https://github.com/tati2327/TECbox/wiki/Uso-del-sitio-web)
