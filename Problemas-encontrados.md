@@ -10,6 +10,6 @@ Entre los problemas encontrados durante el desarrollo de la tarea se pueden enco
 
 * Transferir información: Se presentaron inconveniente en el proceso de pasar información de una vista de la página web a otra. Se intento manejar párametros para los componentes y utilizar estos como datos de entrada mas no funciono. La solución correcta fue hacer uso de localStorage para guardar algunas variables con su respectivo label.
 
-* Obtener el valor de un input: Se presentaron problemas para obtener el valor de un campo de texto.********###TATIIIIII###******** HACE FALTA EXPLICAR QUE SE INTENTÓ, QUE SIRVIÓ Y UNA CONCLUSIÓN
+* Obtener el valor de un input: Se presentaron problemas para obtener el valor de un campo de texto, ya que en muchos lugares lo hacían con _ngModules_ , pero no permitía pasar la información, así que se probó con asignar el id a los input de la siguiente manera _#id_ y pasar el dato a través del evento de click de algún botón.
 
 * Dropdown menu: Al intentar implementar el componente dropdown se encontraron muchos inconvenientes. Inicialmente 
