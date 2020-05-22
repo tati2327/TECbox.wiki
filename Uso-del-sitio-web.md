@@ -26,9 +26,16 @@ Esta vista le permitirá manejar todo lo referente a su cuenta cliente en TECBox
 Ingrese los datos que se le solicitan en pantalla para poder realizar compras, gestionar paquetes y disfrutar de todas las funcionalidades que ofrece TECBox. Recuerde ingresar un nombre de usuario válido y recordar su contraseña.
 
    **Modify**
+
 ![image](https://user-images.githubusercontent.com/43054464/82630758-e82c7b00-9bb0-11ea-9b33-c16ca92157b4.png)
 
-Para realizar algún cambio sobre su cuenta debe dirigirse a "Modify" donde se le pedirá que ingrese el campo que desea cambiar así como, la nueva información.
+Para realizar algún cambio sobre su cuenta debe dirigirse a "Modify" donde se le pedirá que ingrese el campo que desea cambiar así como, la nueva información. Se le mostrará toda la información actualizada.
+
+   **Delete**
+
+![image](https://user-images.githubusercontent.com/43054464/82631146-0cd52280-9bb2-11ea-9936-7dd4c8332453.png)
+
+Borrar la cuenta de TECBox. Eliminará su información de la aplicación.
 
 4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
 ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
