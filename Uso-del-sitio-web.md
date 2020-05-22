@@ -67,22 +67,35 @@ Lo regresara a la tienda principal donde puede continuar comprando.
 ## Reports View
 En esta sección existe la posibilidad de acceder a 3 vistas, las cuales son sales, tracking y shipped Products.
 Esto se puede realizar accediendo desde un menú desplegable que se encuentra en la parte superior de la parte derecha y se puede observar con solo dar click sobre el botón ¨Reports¨, tal como se muestra a continuación.
+
 ![](https://github.com/tati2327/TECbox/blob/master/Reports.jpeg)
+
 ![](https://github.com/tati2327/TECbox/blob/master/Dropdown.jpeg)
+
 A partir de este punto ya podemos acceder a cualquiera de las 3 vistas, las cuales procederemos a detallar.
+
 ### Sales
+
 En esta vista podremos encontrar una tabla que presenta los productos más vendidos por Tecbox.
 https://github.com/tati2327/TECbox/blob/master/SalesView.jpeg
 Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre los campos de texto sobre la parte superior izquierda de la tabla. El campo de texto de la izquierda representa la fecha inicial y el de la derecha la fecha final con las cuales vamos a filtrar la información. Cada cuadro de texto al presionarlo nos mostrará un calendario en el cual debemos elegir una fecha en cada uno, esto se logra con solo dar click sobre alguno de los días que muestra. Tal como se observa en la siguiente imagen.
+
 ![](https://github.com/tati2327/TECbox/blob/master/Calendar.jpeg)
 
 ### Tracking
+
 En esta vista podremos encontrar una tabla que presenta los productos que están en ruta.
+
 ![](https://github.com/tati2327/TECbox/blob/master/TrackingView.jpeg)
+
 Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre el campo de texto que dice ¨enter a route¨, escribir la parte de la ruta en la que estamos interesados y finalmente dar click sobre el botón ¨search¨, con la cual vamos a poder obtener la información de la tabla en la que únicamente aparece la ruta que hemos introducido y su estado es ¨listo para entrega¨.
 
 ### Shipped Products
+
 En esta vista podremos encontrar una tabla que presenta los productos que ya se han entregado y el respectivo repartidor a cargo de su entrega.
+
 ![](https://github.com/tati2327/TECbox/blob/master/ShippedView.jpeg)
+
 Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre los campos de texto sobre la parte superior izquierda de la tabla. El campo de texto de la izquierda representa la fecha inicial y el de la derecha la fecha final con las cuales vamos a filtrar la información. Cada cuadro de texto al presionarlo nos mostrará un calendario en el cual debemos elegir una fecha en cada uno, esto se logra con solo dar click sobre alguno de los días que muestra. Tal como se observa en la siguiente imagen.
+
 ![](https://github.com/tati2327/TECbox/blob/master/Calendar.jpeg)
