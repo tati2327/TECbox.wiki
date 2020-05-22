@@ -5,7 +5,8 @@ Cada tarjeta le mostrará un artículo con su respectivo precio, descripción e 
 
 Al lado izquierdo de la pantalla se encuentra la opción de filtro por precio, el cual le permitirá manejar que artículos aparecerán en su pantalla de Shop.
 
-En la parte superior derecha de la pantalla encontrará la barra de navegación
+En la parte superior derecha de la pantalla encontrará la barra de navegación donde podrá moverse entre las diferentes vistas. La vista cliente le ofrecerá las siguientes sub páginas.
+
 4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
 ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
 número de cédula (Física o Jurídica), correo electrónico, casillero, Teléfono
