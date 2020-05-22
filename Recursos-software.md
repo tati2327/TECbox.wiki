@@ -23,3 +23,11 @@ Para la instalación de bootstrap en el proyecto se requiere pegar el siguiente 
 > `<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>`
 
 > `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>`
+
+### 3. JSON Server
+Requerimientos para instalar json server:
+
+| Elemento  | Descripción |
+| ------------- | ------------- |
+| NodeJS |  Es necesario contar con este entorno ya instalado en tu equipo, si aún no lo instalas, visita su página web y sigue los pasos |
+| Cliente REST  | Este en realidad no es un requerimiento, pero es aconsejable para poder probar la API con distintos parámetros y escenarios antes de escribir una línea de código. Yo uso POSTMAN, pero cualquiera puede servir.|
