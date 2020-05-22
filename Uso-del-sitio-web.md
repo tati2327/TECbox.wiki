@@ -55,20 +55,11 @@ Esta ventana le permitirá visualizar toda actualización sobre el estado de su 
    3. Shop
 
 Lo regresara a la tienda principal donde puede continuar comprando.
-4.1.1.4.2. Gestión de Clientes/creación del casillero: El sistema debe permitir
-ingresar, modificar y eliminar clientes, de los cuales se guarda nombre completo,
-número de cédula (Física o Jurídica), correo electrónico, casillero, Teléfono
-celular y de la casa, dirección de entrega (Provincia, cantón, distrito y otras
-señas), usuario y password.
-4.1.1.4.3. Rastreo de paquete: El sistema debe proveer una consulta donde se
-ingresa el número de traqueo del paquete y le mostrara en pantalla el detalle
-del rastreo del paquete.
-4.1.1.4.4. Compra de productos: por cada compra se almacenará entre otros datos:
-producto(s) que se vende(n), cantidad, precio unitario por producto y precio
-total, finalmente se podrá ver el precio de la venta total, descuento e impuesto.
-Una vez finalizada la venta existirá un proceso automático de creación de
-paquete y asignación del paquete al cliente.
-   
+
+![image](https://user-images.githubusercontent.com/43054464/82631933-09db3180-9bb4-11ea-8097-6169de13fea4.png)
+
+
+
 ## Admin View
 
 ## Bodega View
