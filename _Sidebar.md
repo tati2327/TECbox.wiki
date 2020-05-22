@@ -4,13 +4,14 @@
 * [Estructuras y Entidades desarrolladas](https://github.com/tati2327/TECbox/wiki/Estructuras-y-Entidades-Desarrolladas)
 * [Arquitectura desarrollada](https://github.com/tati2327/TECbox/wiki/Arquitectura-desarrollada)
 * [Diagrama de clases](https://github.com/tati2327/TECbox/wiki/Diagrama-de-clases)
-* [Diagrama conceptual](https://github.com/tati2327/TECbox/blob/master/Diagrama%20Conceptual%20de%20la%20Base%20de%20Datos.png)
+* [Diagrama conceptual](https://github.com/tati2327/TECbox/wiki/Diagrama-conceptual)
 * [Problemas sin solución](https://github.com/tati2327/TECbox/wiki/Problemas-sin-soluci%C3%B3n)
 * [Problemas encontrados](https://github.com/tati2327/TECbox/wiki/Problemas-encontrados)
 * [Conclusiones y Recomendaciones](https://github.com/tati2327/TECbox/wiki/Conclusiones-y-Recomendaciones-del-proyecto)
 * [Bibliografía Consultada](https://github.com/tati2327/TECbox/wiki/Bibliograf%C3%ADa-Consultada)
 
 **Plan de Trabajo**
+* [Plan de Trabajo](https://github.com/tati2327/TECbox/wiki/Plan-de-Trabajo)
 * [Actividades planeadas y su responsable](https://github.com/tati2327/TECbox/wiki/Actividades-planeadas-y-su-responsable.)
 * [Uso de un manejador de código](https://github.com/tati2327/TECbox)
 
