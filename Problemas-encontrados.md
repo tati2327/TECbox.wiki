@@ -8,7 +8,7 @@ Entre los problemas encontrados durante el desarrollo de la tarea se pueden enco
 
 * Bootstrap: Se tuvieron algunos problemas relacionados con su instalación. Se pudo arreglar copiando el link en el index.html
 
-* Transferir información: Se presentaron inconveniente en el proceso de pasar información de una vista de la página web a otra.·******###MARIAAAAA·###****** HACE FALTA EXPLICAR QUE SE INTENTÓ, QUE SIRVIÓ Y UNA CONCLUSIÓN
+* Transferir información: Se presentaron inconveniente en el proceso de pasar información de una vista de la página web a otra. Se intento manejar párametros para los componentes y utilizar estos como datos de entrada mas no funciono. La solución correcta fue hacer uso de localStorage para guardar algunas variables con su respectivo label.
 
 * Obtener el valor de un input: Se presentaron problemas para obtener el valor de un campo de texto.********###TATIIIIII###******** HACE FALTA EXPLICAR QUE SE INTENTÓ, QUE SIRVIÓ Y UNA CONCLUSIÓN
 
