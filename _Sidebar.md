@@ -21,5 +21,5 @@
 * [Preguntas Frecuentes](https://github.com/tati2327/TECbox/wiki/Preguntas-Frecuentes)
 
 **Documento de Instalación**
-* [Servidor Web](https://github.com/tati2327/TECbox/wiki/Uso-del-sitio-web)
+* [Requerimientos del Sistema](https://github.com/tati2327/TECbox/wiki/Requerimientos-del-Sistema)
 
