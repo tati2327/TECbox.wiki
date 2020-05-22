@@ -90,7 +90,7 @@ En esta vista podremos encontrar una tabla que presenta los productos que están
 
 ![](https://github.com/tati2327/TECbox/blob/master/TrackingView.jpeg)
 
-Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre el campo de texto que dice ¨enter a route¨, escribir la parte de la ruta en la que estamos interesados y finalmente dar click sobre el botón ¨search¨, con la cual vamos a poder obtener la información de la tabla en la que únicamente aparece la ruta que hemos introducido y su estado es ¨listo para entrega¨.
+Aquí tenemos la posibilidad de filtrar la información con solo dar click sobre el campo de texto que dice ¨enter a route¨, debemos escribir la parte de la ruta en la que estamos interesados y finalmente dar click sobre el botón ¨search¨, con la cual vamos a poder obtener la información de la tabla en la que únicamente aparece la ruta que hemos introducido y su estado es ¨listo para entrega¨.
 
 ### Shipped Products
 
