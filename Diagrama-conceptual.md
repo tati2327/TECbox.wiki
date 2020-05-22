@@ -1,1 +1,1 @@
-jgdxfcnmvn
+![Diagrama conceptual](https://github.com/tati2327/TECbox/blob/master/Diagrama%20Conceptual%20de%20la%20Base%20de%20Datos.png)
