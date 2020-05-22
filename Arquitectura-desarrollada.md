@@ -1,1 +1,1 @@
-cosas que se usaron web servers lib etc
+![Arquitectura](https://github.com/tati2327/TECbox/blob/master/Arquitectura%20Desarrollada.png)
